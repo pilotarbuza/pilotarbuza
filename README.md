@@ -22,7 +22,7 @@ An aviation documentation assistant that runs as a Telegram Mini App and a PWA. 
 An open collection of civil aviation documentation (Boeing, Airbus, regional jets) on my own Nextcloud server, with metadata indexed automatically.
 
 ### [Anemos Aircraft — ANY1](https://github.com/Anemos-Aircraft/anemos-aircraft-any1-public)
-My VTOL UAV engineering project at Selçuk University with [Anemos Aircraft](https://github.com/Anemos-Aircraft) ([anemosaircraft.com](https://anemosaircraft.com) · [brand kit](https://github.com/Anemos-Aircraft/brand-public)). ANY1 is an electric tilt-tricopter VTOL UAV (`2.944 m` wingspan, `8.14 kg` take-off mass, `80–88 min` cruise at `19.0 m/s`, ArduPilot) designed for post-wildfire hotspot mapping and crew safety for TEKNOFEST 2027.
+My VTOL UAV engineering project at Selçuk University with [Anemos Aircraft](https://github.com/Anemos-Aircraft) ([anemosaircraft.com](https://anemosaircraft.com) · [brand kit](https://github.com/Anemos-Aircraft/brand-public)). ANY1 is an electric tilt-tricopter VTOL UAV (`2.94 m` wingspan, `~8.1 kg` take-off mass, `60+ min` endurance at `19 m/s`, ArduPilot) designed for post-wildfire hotspot monitoring and crew safety for TEKNOFEST 2027.
 
 ### [Photography](https://photo.pilotarbuza.com)
 Mountain trips and civil and military aircraft spotting in Russia, Türkiye and the Caucasus. The site is static, with full-size photos served from the Adobe Cloud CDN.
